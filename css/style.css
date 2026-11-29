@@ -210,6 +210,12 @@ source{
   text-decoration-color: rgba(rgb(60, 221, 60),rgb(63, 63, 224),rgb(45, 15, 239));
 }
 
+.trajectoria{
+  text-align:center;
+  text-decoration-line:underline;
+  text-decoration-color: rgba(rgb(221, 60, 200),rgb(232, 141, 246),rgb(143, 130, 224));
+}
+
 ::first-letter{
   color: rgb(32, 32, 230);
 }
