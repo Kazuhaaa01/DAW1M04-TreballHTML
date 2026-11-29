@@ -204,6 +204,12 @@ source{
   margin:auto;
 }
 
+.principi{
+  text-align:center;
+  text-decoration-line:underline;
+  text-decoration-color: rgba(rgb(60, 221, 60),rgb(63, 63, 224),rgb(45, 15, 239));
+}
+
 ::first-letter{
   color: rgb(32, 32, 230);
 }
