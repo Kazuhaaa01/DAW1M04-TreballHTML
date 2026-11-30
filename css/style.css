@@ -216,6 +216,20 @@ source{
   text-decoration-color: rgba(rgb(221, 60, 200),rgb(232, 141, 246),rgb(143, 130, 224));
 }
 
+.linia{
+   position:relative;
+   z-index:1;
+   display:flex;
+   flex-direction:column;
+   text-align:left;
+
+}
+
+.text{
+  font-size:13px;
+  text-decoration-color:grey;
+
+}
 ::first-letter{
   color: rgb(32, 32, 230);
 }
