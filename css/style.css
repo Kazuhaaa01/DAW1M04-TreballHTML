@@ -244,6 +244,13 @@ source{
   text-decoration-color:grey;
 
 }
+
+.carrussell>img{
+  width:100px;
+  height:85px;
+  margin:auto;
+
+}
 ::first-letter{
   color: rgb(32, 32, 230);
 }
