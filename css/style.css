@@ -210,11 +210,25 @@ source{
   text-decoration-color: rgba(rgb(60, 221, 60),rgb(63, 63, 224),rgb(45, 15, 239));
 }
 
+.historia{
+   text-align:center;
+  text-decoration-line:underline;
+  text-decoration-color: rgba(rgb(220, 243, 13),rgb(192, 227, 79),rgb(239, 210, 68));
+}
+
+
 .trajectoria{
   text-align:center;
   text-decoration-line:underline;
   text-decoration-color: rgba(rgb(221, 60, 200),rgb(232, 141, 246),rgb(143, 130, 224));
 }
+
+.instruments{
+   text-align:center;
+  text-decoration-line:underline;
+  text-decoration-color: rgba(rgb(60, 192, 221),rgb(33, 95, 116),rgb(62, 54, 110));
+}
+
 
 .linia{
    position:relative;
