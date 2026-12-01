@@ -244,11 +244,19 @@ source{
   text-decoration-color:grey;
 
 }
+.carrussell{
+  display:flex;
+  width:100%;
+
+}
 
 .carrussell>img{
   width:100px;
   height:85px;
   margin:auto;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
 
 }
 ::first-letter{
