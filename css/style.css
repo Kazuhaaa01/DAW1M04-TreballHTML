@@ -259,6 +259,19 @@ source{
   justify-content:space-between;
 
 }
+
+.carrussell>button{
+  border-radius:999px;
+  background-color:rgb(113, 177, 56);
+  justify-content:space-around;
+
+}
+
+.carrussell>button>img{
+  margin:auto;
+  width:15px;
+  height:10px;
+}
 ::first-letter{
   color: rgb(32, 32, 230);
 }
