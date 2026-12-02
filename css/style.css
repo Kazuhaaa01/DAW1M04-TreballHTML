@@ -285,6 +285,14 @@ source{
   justify-content:center;
 }
 
+.comprar:hover{
+  transition: transform .10 ease-in, background-color .15 ease-in, border-color .10 ease-in;
+}
+
+li:hover{
+  transition: transform .5 ease, background-color .5 ease, border-color .5 ease;
+}
+
 .esgotat{
   text-justify:right;
   font-size:20px;
