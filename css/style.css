@@ -277,6 +277,26 @@ source{
   width:15px;
   height:10px;
 }
+
+.comprar{
+  text-justify:right;
+  background-color:plum;
+  font-size:20px;
+  justify-content:center;
+}
+
+.esgotat{
+  text-justify:right;
+  font-size:20px;
+  justify-content:center;
+  -webkit-text-fill-color: transparent;
+  background-clip: content-box;
+  -webkit-background-clip: content-box;
+  background-color: plum;
+  
+
+}
+
 ::first-letter{
   color: rgb(32, 32, 230);
 }
