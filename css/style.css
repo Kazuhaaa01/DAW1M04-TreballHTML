@@ -124,6 +124,11 @@ div>h1{
   margin:auto;
 }
 
+div>h2{
+  margin:auto;
+  text-align:center;
+}
+
 div>img{
   height:70px;
   width:70px;
