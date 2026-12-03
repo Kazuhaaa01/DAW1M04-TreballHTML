@@ -305,6 +305,17 @@ li:hover{
 
 }
 
+.formulari{
+  background-color:gray;
+  border-radius: 90px;
+  border-color:rgb(148, 231, 71);
+  align-items:center;
+}
+
+#nom, #tel, #email, #motiu, #missatge:focus{
+  transition: .10 ease-out, background-color .10 ease-out, border-color .10 ease-out;
+}
+
 ::first-letter{
   color: rgb(32, 32, 230);
 }
