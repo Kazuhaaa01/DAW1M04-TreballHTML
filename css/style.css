@@ -210,6 +210,12 @@ source{
   display:flex;
   flex-direction:row;
   margin:auto;
+  border:2px black dashed;
+  
+}
+
+.targetes:hover{
+   transition: transform .25s ease-in-out, border-color .25s ease-in-out;
 }
 
 .principi{
