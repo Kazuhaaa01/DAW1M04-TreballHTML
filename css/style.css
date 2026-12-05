@@ -325,11 +325,13 @@ li:hover{
   text-decoration-color:bisque;
 }
 
-@media {
-  .mobil{
+
+  
+@media screen {
+   .mobil{
     max-width:760px;
-  }
-}
+   }
+} 
 
 ::first-letter{
   color: rgb(32, 32, 230);
