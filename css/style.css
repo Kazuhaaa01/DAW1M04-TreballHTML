@@ -341,6 +341,30 @@ li:hover{
   rotate: 2 rad;
 }
 
+#efectes{
+  background-color:aquamarine;
+  width:25px;
+  height:25px;
+  border-color:rgb(239, 89, 196);
+  border: 2px solid;
+}
+
+#efectes:checked{
+  background-color: rgb(23, 209, 9);
+}
+
+#efectes:focus{
+  border-color:rgb(171, 154, 209);
+}
+
+#efectes:disabled{
+  background-color:white;
+}
+
+#efectes:disabled:checked{
+  background-color: rgb(23, 209, 9);
+}
+
 ::first-letter{
   color: rgb(32, 32, 230);
 }
