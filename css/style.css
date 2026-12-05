@@ -218,6 +218,11 @@ source{
    transition: transform .25s ease-in-out, border-color .25s ease-in-out;
 }
 
+.targetes:disabled{
+  animation-play-state:paused;
+}
+
+
 .principi{
   text-align:center;
   text-decoration-line:underline;
