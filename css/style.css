@@ -335,6 +335,10 @@ li:hover{
    }
 } 
 
+.key>img{
+  rotate:70%;
+}
+
 ::first-letter{
   color: rgb(32, 32, 230);
 }
