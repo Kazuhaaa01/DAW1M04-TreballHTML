@@ -223,6 +223,7 @@ source{
 }
 
 
+
 .principi{
   text-align:center;
   text-decoration-line:underline;
@@ -328,6 +329,7 @@ li:hover{
   align-items:center;
 }
 
+
 #nom, #tel, #email, #motiu, #missatge:focus{
   transition: .10s ease-out, background-color .10s ease-out, border-color .10s ease-out;
 }
@@ -352,7 +354,23 @@ li:hover{
   rotate: 90deg;
   rotate: 0.45turn;
   rotate: 2rad;
+  width:70px;
+  height:70px;
+
 }
+
+.key>img:hover{
+  transition: transform 0.60s ease-in-out;
+  
+}
+
+@media(prefers-reduced-motion:reduce){
+  .key>img{
+    transition:transform 0.5 ease-in;
+  }
+}
+
+
 
 #efectes{
   background-color:aquamarine;
