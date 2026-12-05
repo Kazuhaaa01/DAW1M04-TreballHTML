@@ -336,7 +336,9 @@ li:hover{
 } 
 
 .key>img{
-  rotate:70%;
+  rotate: 90 deg;
+  rotate: 0.45 turn;
+  rotate: 2 rad;
 }
 
 ::first-letter{
