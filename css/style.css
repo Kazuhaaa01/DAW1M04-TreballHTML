@@ -403,6 +403,21 @@ li:hover{
   transition: background-color 0.9s ease-in; 
 }
 
+.link{
+  color:blue;
+}
+.link:hover{
+  color:aliceblue;
+}
+
+.link:visited{
+  color:olivedrab;
+}
+
+.link::selection{
+  color:blueviolet;
+}
+
 ::first-letter{
   color: rgb(32, 32, 230);
 }
