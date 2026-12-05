@@ -372,13 +372,14 @@ li:hover{
 
 
 
-#efectes{
+#efectes[type=radio]{
   background-color:aquamarine;
   width:25px;
   height:25px;
   border-color:rgb(239, 89, 196);
   border: 2px solid;
   margin-left:auto;
+  
 }
 
 
