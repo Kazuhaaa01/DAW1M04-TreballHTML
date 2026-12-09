@@ -356,8 +356,29 @@ li:hover{
   }
 }
 
+@media screen{
+  .key{
+    max-width:750px;
+  }
+}
 
+@media screen{
+  .novetats{
+    max-width:760px;
+  }
+}
 
+@media screen{
+  .album{
+    max-width:790px;
+  }
+}
+
+@media screen{
+  footer{
+    max-width:770px;
+  }
+}
 
 
 .key>img{
