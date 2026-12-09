@@ -364,6 +364,10 @@ li:hover{
   
 }
 
+.fila>img:hover{
+   transition: transform 0.60s ease-in;
+}
+
 @media(prefers-reduced-motion:reduce){
   .key>img{
     transition:transform 0.5 ease-in;
