@@ -350,12 +350,15 @@ li:hover{
    }
 } 
 
+
+
 .key>img{
   rotate: 90deg;
   rotate: 0.45turn;
   rotate: 2rad;
   width:70px;
   height:70px;
+  margin:auto;
 
 }
 
