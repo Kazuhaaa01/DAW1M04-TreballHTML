@@ -3,81 +3,121 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Inici</title>
+    <title>Canya de sucre — Viu la emoció d’un concert!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Playfair+Display+SC:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body class="mobil">
-    <header>
-      <img src="img/canyas.png" alt="Logo de Canya De Sucre" class="logo" width="120">
-      <nav aria-label="Navegació principal">
-        <a href="index.html">Inici</a>
-        <a href="musica.html">Música</a>
-        <a href="historia.html">Història</a>
-        <a href="concerts.html">Concerts</a>
-        <a href="contacte.html">Contactes</a>
-      </nav>
+  <body>
+    <header class="site-header">
+      <div class="contenedor header-contenido">
+        <img
+          src="img/canyas.png"
+          alt="Logo de Canya De Sucre"
+          class="logo"
+          width="100"
+          height="100"
+        />
+        <a href="index.html" class="logo">Canya de sucre</a>
+        <nav class="nav-principal" aria-label="Navegació principal">
+          <a href="concerts.html">Concerts</a>
+          <a href="musica.html">Música</a>
+          <a href="historia.html">Historia</a>
+          <a href="contacte.html">Contacte</a>
+        </nav>
+      </div>
     </header>
+
     <main>
-      <h1 class="inici">Inici</h1>
+      <section class="hero">
+        <div class="contenedor">
+          <span class="etiqueta-destacada"
+            >Música en viu &amp; cultura indie</span
+          >
+          <h1>Canya de sucre</h1>
+          <p class="tagline"><em>Viu la emoció d’un concert!</em></p>
+          <p class="hero-descripcion">
+            Submergeix-te en la proposta musical de Canya de Sucre. Una
+            combinació vibrant de passió musical, connexió emocional i
+            expressivitat artística en cada actuació.
+          </p>
+          <a href="concerts.html" class="btn-primario">Pròxims concerts</a>
+        </div>
+      </section>
+
+      <section class="seccion-crema" aria-labelledby="novetats-titol">
+        <div class="contenedor">
+          <h2 id="novetats-titol">Últimes novetats</h2>
+          <div class="grid-valores">
+            <article class="tarjeta-collage">
+              <img src="img/album.png" alt="Portada de l’àlbum Últim adéu" />
+              <h3>Últim adéu</h3>
+              <p>Llançament: 23/11/2026</p>
+            </article>
+            <article class="tarjeta-collage">
+              <img
+                src="img/album2.png"
+                alt="Portada de l’àlbum Una vida per endavant"
+              />
+              <h3>Una vida per endavant</h3>
+              <p>Llançament: 15/11/2025</p>
+            </article>
+            <article class="tarjeta-collage">
+              <img src="img/album3.png" alt="Portada de l’àlbum Aparició" />
+              <h3>Aparició</h3>
+              <p>Llançament: 19/11/2024</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="essencia" class="seccion-crema">
+        <div class="contenedor">
+          <p class="sub">Pilars del grup</p>
+          <h2>Els Nostres Valors</h2>
+          <div class="grid-valores">
+            <article class="tarjeta-collage">
+              <h3>Passió Musical</h3>
+              <p>
+                Passió autèntica per la creació i la interpretació musical en
+                cada nota i llançament.
+              </p>
+            </article>
+            <article class="tarjeta-collage">
+              <h3>Connexió Emocional</h3>
+              <p>
+                Creem un vincle profund amb els oients a través de lletres
+                evocadores i experiències en directe.
+              </p>
+            </article>
+            <article class="tarjeta-collage">
+              <h3>Comunitat</h3>
+              <p>
+                Construïm una comunitat unida al voltant de la cultura, la festa
+                i la celebració de la música.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
     </main>
-    <h5 id="efectes">Efectes visuals:</h5>
-    
-    <script src="js/script.js"></script>
-    <h3 class="justificar">Benvinguts a </h3>
-    <h1 class="justificar">Canya de sucre</h1>
-    <hero class="key">
-     <img src="img/artista.jpg" alt="Foto d'Abril de Miró tocant el baix" height:80px width:80px>
-     <p>Abril de Miró(Dona-li canya!)</p> 
-     <p class="boto">Contactes</p>
-    </hero>
-    <div>
-      <p>Àlbum més recent:</p>
-      <img src="img/album.png" alt="Caratula de l'àlbum: últim adéu">
-    </div>
-    <div>
-      <h2>Últimes novetats</h2>
-      <div class="fila">
-      <div>
-      <img src="img/album.png" alt="Caratula de l'àlbum: últim adéu">
-      <p class="titol">Últim adéu</p>
-      <p class="data">Llançament: 23/11/2026</p>
-      
-      </div>
-      <div>
-      <img src="img/album2.png" alt="Caratula de l'àlbum: Una vida per endavant">
-      <p class="titol">Una vida per endavant</p>
-      <p class="data">Llançament: 15/11/2025</p>
-    
-      </div>
-      <div>
-        <img src="img/album3.png" alt="Caratula de l'àlbum: Aparició">
-        <p class="titol">Aparició</p>
-        <p class="data">Llançament: 19/11/2024</p>
-      </div>
-    </div>
-    </div>
-    
 
-
-
-    
-    <footer>
-    <h3>Contactes</h3>
-    <div class="fila">
-     <a href="https://www.instagram.com/">Instagram</a>
-     <img src="img/instagram.png" alt="logo d'Instagram">
-     <a href="https://www.tiktok.com/ca/">Tik Tok</a>
-     <img src="img/tik-tok.png" alt="logo de Tik Tok">
-     <a href="https://www.youtube.com/">Youtube</a>
-     <img src="img/youtube.png" alt="Youtube">
-     <a href="https://open.spotify.com/intl-es">Spotify</a>
-     <img src="img/spotify.png" alt="logo de Spotify">
-     <a class="link" href="tel: 234 13 21 16">Telèfon</a>
-    <div> 
-    <p class="dreta">©Canya De Sucre, 2026</p>  
+    <footer id="comunitat" class="site-footer">
+      <div class="contenedor">
+        <p class="footer-marca">Canya de sucre</p>
+        <p><em>Viu la emoció d’un concert!</em></p>
+        <nav aria-label="Xarxes socials">
+          <a href="https://www.instagram.com/">Instagram</a>
+          <a href="https://www.tiktok.com/ca/">TikTok</a>
+          <a href="https://www.youtube.com/">YouTube</a>
+          <a href="https://open.spotify.com/intl-es">Spotify</a>
+          <a href="tel:234132116">Telèfon</a>
+        </nav>
+      </div>
     </footer>
-    
-    
-  
   </body>
 </html>

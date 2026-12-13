@@ -1,1 +1,0 @@
-// Lògica compartida del projecte.
