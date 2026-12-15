@@ -3,82 +3,356 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Història</title>
+    <title>Canya de sucre — Viu la emoció d’un concert!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Playfair+Display+SC:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- 1. Bulma CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css"
+    />
+
+    <!-- 2. Bootstrap Icons-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body class="mobil">
-    <header>
-      <img src="img/canyas.png" alt="Logo de Canya De Sucre" class="logo" width="120">
-      <nav aria-label="Navegació principal">
-        <a href="index.html">Inici</a>
-        <a href="musica.html">Música</a>
-        <a href="historia.html">Història</a>
-        <a href="concerts.html">Concerts</a>
-        <a href="contacte.html">Contacte</a>
-      </nav>
+  <body>
+    <header class="site-header">
+      <div class="contenedor header-contenido">
+        <img
+          src="img/canyas.png"
+          alt="Logo de Canya De Sucre"
+          class="logo"
+          width="100"
+          height="100"
+        />
+        <a href="index.html" class="logo">Canya de sucre</a>
+        <nav class="nav-principal" aria-label="Navegació principal">
+          <a href="concerts.html">Concerts</a>
+          <a href="musica.html">Música</a>
+          <a href="historia.html" class="active">Historia</a>
+          <a href="contacte.html">Contacte</a>
+        </nav>
+      </div>
     </header>
-    <main>
-      <h1>Història</h1>
+
+    <main class="container seccio-historia">
+      <p class="sub">Els nostres orígens</p>
+      <h1 class="titol-contacte">Història</h1>
+
+      <div class="columns is-variable is-6 mb-6">
+        <div class="column is-flex">
+          <article
+            class="tarjeta-collage tarjeta-historia is-flex is-flex-direction-column is-justify-content-space-between"
+          >
+            <div>
+              <span class="tag is-dark mb-3">2005 · Els primers acords</span>
+              <h2 class="subtitol-targeta">Inicis</h2>
+              <p class="mb-4">
+                La Abril de Miró, a l'escola pública de CEIP Sant Miquel, va
+                realitzar una actuació amb el baix pels Jocs Florals de 2005
+                quan tenia 13 anys. Fins aquell moment no practicava molt, però
+                tenia un talent natural. La seva actuació va ser tant exitosa
+                que va decidir repetir-la per a la resta de Jocs Florals en
+                aquella escola.
+              </p>
+            </div>
+            <img src="img/ceip.png" alt="Escola pública de CEIP Sant Miquel" />
+          </article>
+        </div>
+
+        <div class="column is-flex">
+          <article
+            class="tarjeta-collage tarjeta-historia is-flex is-flex-direction-column is-justify-content-space-between"
+          >
+            <div>
+              <span class="tag is-dark mb-3">La unió del grup</span>
+              <h2 class="subtitol-targeta">Baix i bateria</h2>
+              <p class="mb-4">
+                Després de graduar-se, la Abril va apuntar-se a una escola de
+                música de Roser Cabanas. Allà va conèixer en Pep Castro, un
+                músic que tocava la bateria. Ràpidament es van fer amics i feien
+                assajos junts. Quan es van graduar, van decidir començar una
+                carrera com a músics i així va néixer Canya de sucre.
+              </p>
+            </div>
+            <img src="img/roser.jpg" alt="Escola de música de Roser Cabanas" />
+          </article>
+        </div>
+      </div>
+
+      <section
+        class="seccio-trajectoria mb-6"
+        aria-labelledby="titol-trajectoria"
+      >
+        <h2 id="titol-trajectoria" class="titol-secundari">Trajectòria</h2>
+
+        <div class="linies-trajectoria is-flex is-flex-direction-column">
+          <article class="linia tarjeta-collage">
+            <div
+              class="is-flex is-align-items-center is-flex-wrap-wrap mb-2 capcalera-fita"
+            >
+              <span class="tag is-dark is-medium">2005</span>
+              <span class="icon-text fita-etiqueta">
+                <span class="icon"
+                  ><i class="bi bi-music-note-beamed"></i
+                ></span>
+                <strong>Jocs Florals al CEIP Sant Miquel</strong>
+              </span>
+            </div>
+            <p class="text">
+              L'Abril comença a interessar-se més per tocar el baix i la
+              guitarra gràcies als Jocs Florals.
+            </p>
+          </article>
+
+          <article class="linia tarjeta-collage">
+            <div
+              class="is-flex is-align-items-center is-flex-wrap-wrap mb-2 capcalera-fita"
+            >
+              <span class="tag is-dark is-medium">2010</span>
+              <span class="icon-text fita-etiqueta">
+                <span class="icon"><i class="bi bi-people-fill"></i></span>
+                <strong>Escola de Música Roser Cabanas</strong>
+              </span>
+            </div>
+            <p class="text">
+              L'Abril entra a l'escola de Roser Cabanas i coneix en Pep Castro.
+            </p>
+          </article>
+
+          <article class="linia tarjeta-collage">
+            <div
+              class="is-flex is-align-items-center is-flex-wrap-wrap mb-2 capcalera-fita"
+            >
+              <span class="tag is-dark is-medium">2014</span>
+              <span class="icon-text fita-etiqueta">
+                <span class="icon"><i class="bi bi-stars"></i></span>
+                <strong>Naixement de Canya de Sucre</strong>
+              </span>
+            </div>
+            <p class="text">
+              Un cop graduats, l'Abril i en Pep creen Canya de Sucre.
+            </p>
+          </article>
+
+          <article class="linia tarjeta-collage">
+            <div
+              class="is-flex is-align-items-center is-flex-wrap-wrap mb-2 capcalera-fita"
+            >
+              <span class="tag is-dark is-medium">2016</span>
+              <span class="icon-text fita-etiqueta">
+                <span class="icon"><i class="bi bi-disc-fill"></i></span>
+                <strong>Debut discogràfic</strong>
+              </span>
+            </div>
+            <p class="text">
+              Es publica el seu primer àlbum: <em>Fins a quan?</em>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="seccio-instruments" aria-labelledby="titol-instruments">
+        <h2 id="titol-instruments" class="titol-secundari">
+          Instruments utilitzats
+        </h2>
+        <p class="descripcio-carrussell mb-5">
+          <strong>
+            Tots els instruments usats per l'Abril i en Pep al llarg de la seva
+            trajectòria com a músics.
+          </strong>
+        </p>
+
+        <input
+          type="radio"
+          name="carrusel-inst"
+          id="inst-1"
+          class="radio-ocult"
+          checked
+        />
+        <input
+          type="radio"
+          name="carrusel-inst"
+          id="inst-2"
+          class="radio-ocult"
+        />
+        <input
+          type="radio"
+          name="carrusel-inst"
+          id="inst-3"
+          class="radio-ocult"
+        />
+        <input
+          type="radio"
+          name="carrusel-inst"
+          id="inst-4"
+          class="radio-ocult"
+        />
+
+        <div class="carrussell-contenidor tarjeta-collage">
+          <label
+            for="inst-4"
+            class="fletxa-carrusel esquerra prev-1"
+            aria-label="Instrument anterior"
+          >
+            <i class="bi bi-chevron-left"></i>
+          </label>
+          <label
+            for="inst-1"
+            class="fletxa-carrusel esquerra prev-2"
+            aria-label="Instrument anterior"
+          >
+            <i class="bi bi-chevron-left"></i>
+          </label>
+          <label
+            for="inst-2"
+            class="fletxa-carrusel esquerra prev-3"
+            aria-label="Instrument anterior"
+          >
+            <i class="bi bi-chevron-left"></i>
+          </label>
+          <label
+            for="inst-3"
+            class="fletxa-carrusel esquerra prev-4"
+            aria-label="Instrument anterior"
+          >
+            <i class="bi bi-chevron-left"></i>
+          </label>
+
+          <div class="carrussell-finestra">
+            <div class="carrussell-pista">
+              <figure class="carrussell-slide">
+                <img
+                  src="img/baix1.jpg"
+                  alt="G&amp;L Tribute L-2000 Electric Bass, el primer baix que va usar l'Abril"
+                />
+                <figcaption>
+                  <strong>G&amp;L Tribute L-2000 Electric Bass</strong> — Primer
+                  baix de l'Abril
+                </figcaption>
+              </figure>
+
+              <figure class="carrussell-slide">
+                <img
+                  src="img/baix2.jpg"
+                  alt="Fender American Professional Classic Precision Bass Maple Fingerboard, el segon baix que ha usat l'Abril"
+                />
+                <figcaption>
+                  <strong
+                    >Fender American Professional Classic Precision Bass</strong
+                  >
+                  — Segon baix de l'Abril
+                </figcaption>
+              </figure>
+
+              <figure class="carrussell-slide">
+                <img
+                  src="img/bateria1.png"
+                  alt="DrumCraft Urban Beat Drum Set BK, primera bateria que va usar en Pep"
+                />
+                <figcaption>
+                  <strong>DrumCraft Urban Beat Drum Set BK</strong> — Primera
+                  bateria d'en Pep
+                </figcaption>
+              </figure>
+
+              <figure class="carrussell-slide">
+                <img
+                  src="img/bateria2.png"
+                  alt="Mapex Comet Fusion 18, segona bateria usada per en Pep"
+                />
+                <figcaption>
+                  <strong>Mapex Comet Fusion 18</strong> — Segona bateria d'en
+                  Pep
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <label
+            for="inst-2"
+            class="fletxa-carrusel dreta next-1"
+            aria-label="Instrument següent"
+          >
+            <i class="bi bi-chevron-right"></i>
+          </label>
+          <label
+            for="inst-3"
+            class="fletxa-carrusel dreta next-2"
+            aria-label="Instrument següent"
+          >
+            <i class="bi bi-chevron-right"></i>
+          </label>
+          <label
+            for="inst-4"
+            class="fletxa-carrusel dreta next-3"
+            aria-label="Instrument següent"
+          >
+            <i class="bi bi-chevron-right"></i>
+          </label>
+          <label
+            for="inst-1"
+            class="fletxa-carrusel dreta next-4"
+            aria-label="Instrument següent"
+          >
+            <i class="bi bi-chevron-right"></i>
+          </label>
+        </div>
+
+        <div class="punts-carrusel">
+          <label
+            for="inst-1"
+            class="punt"
+            aria-label="Veure instrument 1"
+          ></label>
+          <label
+            for="inst-2"
+            class="punt"
+            aria-label="Veure instrument 2"
+          ></label>
+          <label
+            for="inst-3"
+            class="punt"
+            aria-label="Veure instrument 3"
+          ></label>
+          <label
+            for="inst-4"
+            class="punt"
+            aria-label="Veure instrument 4"
+          ></label>
+        </div>
+      </section>
     </main>
-    <h1 class="titol">Trajectòria</h1>
-    <div>
-    <h2 class="principi">Inicis</h2>
-    <p>La Abril de Miró, a l'escola pública de CEIP Sant Miquel, va realitzar una actuació amb el baix per els Jocs Florals de 2005 quan tenia 13 anys.
-      Fins aquell moment no practicava molt, però tenia un talent natural. La seva actuació va ser tant exitosa, que va decidir repetir-la per a la resta de Jocs Florals en aquella escola.
-    </p>
-    <img src="img/ceip.png" alt="Foto de l'escola pública de CEIP Sant Miquel">
-    <h2 class="historia">Baix i bateria</h2>
-    <p>Després de graduar-se, la Abril va apuntar-se a una escola de música de Roser Cabanas.
-      Allà, va conéixer a en Pep Castro, un home que es dedicava a tocar la batèria.
-      Ràpidament ell i la Abril es van fer amics, fent ensajos els dos junts.
-      Quan es van graduar, van decidir començar una càrrera com a músics, i així va néixer Canya de sucre.
-      </p>
-      <img src="img/roser.jpg" alt="Foto de l'escola de música de Roser Cabanas">
-    </div>
-      <h2 class="trajectoria">Trajectòria</h2>
-      <div>
-      <div class="linia">
-      <p class="text">L'Abril comença a interesar-se més en tocar la guitarra gràcies a els Jocs Florals</p>
+    <footer class="site-footer">
+      <div
+        class="container is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap"
+      >
+        <div class="social-links">
+          <a href="https://www.instagram.com/" aria-label="Instagram"
+            ><i class="bi bi-instagram"></i
+          ></a>
+          <a href="https://www.tiktok.com/" aria-label="TikTok"
+            ><i class="bi bi-tiktok"></i
+          ></a>
+          <a href="https://www.youtube.com/" aria-label="YouTube"
+            ><i class="bi bi-youtube"></i
+          ></a>
+          <a href="https://open.spotify.com/" aria-label="Spotify"
+            ><i class="bi bi-spotify"></i
+          ></a>
+        </div>
+        <p class="footer-copy">
+          © 2026 Canya de Sucre. Tots els drets reservats.
+        </p>
       </div>
-      <div class="linia">
-        <p class="text"> L'Abril entra a l'escola de Roser Cabanas i coneix a en Castro.</p>
-      </div>
-      <div class="linia">
-        <p class="text"> Un cop graduats, l'Abril i en Pep crean Canya de Sucre.</p>
-      </div>
-      <div class="linia">
-        <p class="text">Es pública el seu primer àlbum Fins a quan?:</p>
-      </div>
-      
-    </div>
-    <h2 class="instruments">Instruments utilitzats</h2>
-    <div class="carrussell">
-     <p><strong>Tots els instruments usats per l'Abril i en Pep al llarg de la seva trajectòria com a músics.</strong></p>
-     <button><img src="img/fletxa_esquerra.png"></button>
-     <img src="img/baix1.jpg" title="G&L Tribute L-2000 Electric Bass" alt="Un G&L Tribute L-2000 Electric Bass, el primer baix que va usar l'Abril">
-     <img src="img/baix2.jpg" title="Fender American Professional CLassic Precision Bass Maple Fingerboard" alt="Un Fender American Professional CLassic Precision Bass Maple Fingerboard, el segon baix que ha usat l'Abril"> 
-     <img src="img/bateria1.png" title="DrumCraft Urban Beat Drum Set BK" alt=" Una DrumCraft Urban Beat Drum Set BK, primera bateria que va usar en Pep">
-     <img src="img/bateria2.png" title="Mapex Comet Fusion 18" alt="Una Mapex Comet Fusion 18, segona bateria usada per en Pep">
-     <button><img src="img/fletxa_dreta.png"></button>
-    </div>
-
-    </div>
-
-    </div>
-    <footer>
-    <h3>Contactes</h3>
-    <div class="fila">
-     <a href="https://www.instagram.com/">Instagram</a>
-     <img src="img/instagram.png" alt="logo d'Instagram">
-     <a href="https://www.tiktok.com/ca/">Tik Tok</a>
-     <img src="img/tik-tok.png" alt="logo de Tik Tok">
-     <a href="https://www.youtube.com/">Youtube</a>
-     <img src="img/youtube.png" alt="Youtube">
-     <a href="https://open.spotify.com/intl-es">Spotify</a>
-     <img src="img/spotify.png" alt="logo de Spotify">
-     <a class="link" href="tel: 234 13 21 16">Telèfon</a>
-    <div> 
-    <p class="dreta">©Canya De Sucre, 2026</p>  
     </footer>
   </body>
 </html>

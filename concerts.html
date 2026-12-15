@@ -3,71 +3,256 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Concerts</title>
+    <title>Canya de sucre — Viu la emoció d’un concert!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Playfair+Display+SC:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- 1. Bulma CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css"
+    />
+
+    <!-- 2. Bootstrap Icons-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body class="mobil">
-    <header>
-      <img src="img/canyas.png" alt="Logo de Canya De Sucre" class="logo" width="120">
-      <nav aria-label="Navegació principal">
-        <a href="index.html">Inici</a>
-        <a href="musica.html">Música</a>
-        <a href="historia.html">Història</a>
-        <a href="concerts.html">Concerts</a>
-        <a href="contacte.html">Contacte</a>
-      </nav>
-    </header>
-    <main>
-      <h1>Concerts</h1>
-    </main>
-    <div>
-      <h2>Concerts més recents</h2>
-      <div>
-        <ul>
-
-          <li>20 de gener| 
-            Madrid-Concerts Gira Passeig |
-            Movistar Arena
-          </li><a href="concerts.html" class="comprar">Comprar</a>
-          <li> 5 de febrer|
-            Barcelona-Concerts Gira Passeig|
-            Palau Sant Jordi
-            </li><p class="esgotat">Esgotat</p>
-            <li> 26 de febrer|
-            Soria-Concerts Gira Passeig|
-            Plaça Mariano Granados
-            </li><a href="concerts.html" class="comprar">Comprar</a>
-            <li> 9 de març|
-            Caracas-Concerts Gira Passeig|
-            Amfiteatre El Hatillo
-            </li><p class="esgotat">Esgotat</p>
-            <li> 27 de març|
-            Sant Joan de Puerto Rico -Concerts Gira Passeig|
-            Teatre Bellas Artes
-            </li><a href="concerts.html" class="comprar">Comprar</a>
-            <li> 8 d'abril|
-            Buenos Aires-Concerts Gira Passeig|
-            Teatre Broadway
-            </li><p class="esgotat">Esgotat</p>
-
+  <body>
+    <header class="site-header">
+      <div class="contenedor header-contenido">
+        <img
+          src="img/canyas.png"
+          alt="Logo de Canya De Sucre"
+          class="logo"
+          width="100"
+          height="100"
+        />
+        <a href="index.html" class="logo">Canya de sucre</a>
+        <nav class="nav-principal" aria-label="Navegació principal">
+          <a href="concerts.html">Concerts</a>
+          <a href="musica.html">Música</a>
+          <a href="historia.html">Historia</a>
+          <a href="contacte.html">Contacte</a>
+        </nav>
       </div>
-    </div>
-    
-    <footer>
-    <h3>Contactes</h3>
-    <div class="fila">
-     <a href="https://www.instagram.com/">Instagram</a>
-    <a href="https://www.instagram.com/">Instagram</a>
-     <img src="img/instagram.png" alt="logo d'Instagram">
-     <a href="https://www.tiktok.com/ca/">Tik Tok</a>
-     <img src="img/tik-tok.png" alt="logo de Tik Tok">
-     <a href="https://www.youtube.com/">Youtube</a>
-     <img src="img/youtube.png" alt="Youtube">
-     <a href="https://open.spotify.com/intl-es">Spotify</a>
-     <img src="img/spotify.png" alt="logo de Spotify">
-     <a class="link" href="tel: 234 13 21 16">Telèfon</a>
-    <div> 
-    <p class="dreta">©Canya De Sucre, 2026</p>  
+    </header>
+
+    <main class="container seccio-concerts">
+      <p class="sub">Gira d'Estiu 2026</p>
+      <h1 class="titol-concerts">Concerts</h1>
+
+
+      <input
+        type="radio"
+        name="filtre-concerts"
+        id="filtre-tots"
+        class="radio-ocult"
+        checked
+      />
+      <input
+        type="radio"
+        name="filtre-concerts"
+        id="filtre-proxims"
+        class="radio-ocult"
+      />
+      <input
+        type="radio"
+        name="filtre-concerts"
+        id="filtre-esgotats"
+        class="radio-ocult"
+      />
+
+      <div class="filtres-concerts">
+        <label for="filtre-tots" class="boto-filtre">Tots (6)</label>
+        <label for="filtre-proxims" class="boto-filtre">Pròxims</label>
+        <label for="filtre-esgotats" class="boto-filtre">Esgotats</label>
+      </div>
+
+      <div class="columns is-multiline llista-concerts">
+        <!-- Concert 1: Disponible -->
+        <div
+          class="column is-6-tablet is-4-desktop is-flex fila-concert disponible"
+        >
+          <article
+            class="tarjeta-collage is-flex is-flex-direction-column is-justify-content-space-between"
+          >
+            <div>
+              <div
+                class="is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap capcalera-targeta mb-3"
+              >
+                <span class="tag is-dark is-medium">15 AGO 2026</span>
+                <span class="tag is-success is-light">Disponible</span>
+              </div>
+              <h3>Benicàssim</h3>
+              <p class="mb-4">
+                <i class="bi bi-geo-alt-fill"></i> Passeig Marítim · 22:30 h
+              </p>
+            </div>
+            <a href="#comprar" class="button is-fullwidth boto-entrada"
+              >Comprar entrada</a
+            >
+          </article>
+        </div>
+
+        <!-- Concert 2: Esgotat -->
+        <div
+          class="column is-6-tablet is-4-desktop is-flex fila-concert esgotat"
+        >
+          <article
+            class="tarjeta-collage is-flex is-flex-direction-column is-justify-content-space-between"
+          >
+            <div>
+              <div
+                class="is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap capcalera-targeta mb-3"
+              >
+                <span class="tag is-dark is-medium">22 AGO 2026</span>
+                <span class="tag is-danger">Esgotat</span>
+              </div>
+              <h3>Calella de Palafrugell</h3>
+              <p class="mb-4">
+                <i class="bi bi-geo-alt-fill"></i> Port Bo · 22:00 h
+              </p>
+            </div>
+            <a
+              href="#esgotat"
+              class="button is-fullwidth boto-entrada boto-desactivat"
+              >Entrades esgotades</a
+            >
+          </article>
+        </div>
+
+        <!-- Concert 3: Disponible -->
+        <div
+          class="column is-6-tablet is-4-desktop is-flex fila-concert disponible"
+        >
+          <article
+            class="tarjeta-collage is-flex is-flex-direction-column is-justify-content-space-between"
+          >
+            <div>
+              <div
+                class="is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap capcalera-targeta mb-3"
+              >
+                <span class="tag is-dark is-medium">29 AGO 2026</span>
+                <span class="tag is-success is-light">Disponible</span>
+              </div>
+              <h3>Barcelona</h3>
+              <p class="mb-4">
+                <i class="bi bi-geo-alt-fill"></i> Moll de la Fusta · 21:30 h
+              </p>
+            </div>
+            <a href="#comprar" class="button is-fullwidth boto-entrada"
+              >Comprar entrada</a
+            >
+          </article>
+        </div>
+
+        <!-- Concert 4: Disponible -->
+        <div
+          class="column is-6-tablet is-4-desktop is-flex fila-concert disponible"
+        >
+          <article
+            class="tarjeta-collage is-flex is-flex-direction-column is-justify-content-space-between"
+          >
+            <div>
+              <div
+                class="is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap capcalera-targeta mb-3"
+              >
+                <span class="tag is-dark is-medium">05 SET 2026</span>
+                <span class="tag is-success is-light">Disponible</span>
+              </div>
+              <h3>Tarragona</h3>
+              <p class="mb-4">
+                <i class="bi bi-geo-alt-fill"></i> Amfiteatre Romà · 22:00 h
+              </p>
+            </div>
+            <a href="#comprar" class="button is-fullwidth boto-entrada"
+              >Comprar entrada</a
+            >
+          </article>
+        </div>
+
+        <!-- Concert 5: Esgotat -->
+        <div
+          class="column is-6-tablet is-4-desktop is-flex fila-concert esgotat"
+        >
+          <article
+            class="tarjeta-collage is-flex is-flex-direction-column is-justify-content-space-between"
+          >
+            <div>
+              <div
+                class="is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap capcalera-targeta mb-3"
+              >
+                <span class="tag is-dark is-medium">11 SET 2026</span>
+                <span class="tag is-danger">Esgotat</span>
+              </div>
+              <h3>Cadaqués</h3>
+              <p class="mb-4">
+                <i class="bi bi-geo-alt-fill"></i> Platja Gran · 22:30 h
+              </p>
+            </div>
+            <a
+              href="#esgotat"
+              class="button is-fullwidth boto-entrada boto-desactivat"
+              >Entrades esgotades</a
+            >
+          </article>
+        </div>
+
+        <!-- Concert 6: Disponible -->
+        <div
+          class="column is-6-tablet is-4-desktop is-flex fila-concert disponible"
+        >
+          <article
+            class="tarjeta-collage is-flex is-flex-direction-column is-justify-content-space-between"
+          >
+            <div>
+              <div
+                class="is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap capcalera-targeta mb-3"
+              >
+                <span class="tag is-dark is-medium">19 SET 2026</span>
+                <span class="tag is-success is-light">Disponible</span>
+              </div>
+              <h3>Vilanova i la Geltrú</h3>
+              <p class="mb-4">
+                <i class="bi bi-geo-alt-fill"></i> Plaça de la Vila · 21:00 h
+              </p>
+            </div>
+            <a href="#comprar" class="button is-fullwidth boto-entrada"
+              >Comprar entrada</a
+            >
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div
+        class="container is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap"
+      >
+        <div class="social-links">
+          <a href="https://www.instagram.com/" aria-label="Instagram"
+            ><i class="bi bi-instagram"></i
+          ></a>
+          <a href="https://www.tiktok.com/" aria-label="TikTok"
+            ><i class="bi bi-tiktok"></i
+          ></a>
+          <a href="https://www.youtube.com/" aria-label="YouTube"
+            ><i class="bi bi-youtube"></i
+          ></a>
+          <a href="https://open.spotify.com/" aria-label="Spotify"
+            ><i class="bi bi-spotify"></i
+          ></a>
+        </div>
+        <p class="footer-copy">
+          © 2026 Canya de Sucre. Tots els drets reservats.
+        </p>
+      </div>
     </footer>
   </body>
 </html>
