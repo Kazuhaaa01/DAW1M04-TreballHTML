@@ -380,7 +380,10 @@ h3,
   border: 2px solid var(--color-cian-oscuro);
   background-color: #ffffff;
   box-shadow: none;
-  transition: border-color 0.3s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  transition:
+    border-color 0.3s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 /* aspecto al recibir el foco */
@@ -524,10 +527,18 @@ h3,
   font-size: 1rem;
 }
 
-#inst-1:checked ~ .carrussell-contenidor .carrussell-pista { transform: translateX(0%); }
-#inst-2:checked ~ .carrussell-contenidor .carrussell-pista { transform: translateX(-25%); }
-#inst-3:checked ~ .carrussell-contenidor .carrussell-pista { transform: translateX(-50%); }
-#inst-4:checked ~ .carrussell-contenidor .carrussell-pista { transform: translateX(-75%); }
+#inst-1:checked ~ .carrussell-contenidor .carrussell-pista {
+  transform: translateX(0%);
+}
+#inst-2:checked ~ .carrussell-contenidor .carrussell-pista {
+  transform: translateX(-25%);
+}
+#inst-3:checked ~ .carrussell-contenidor .carrussell-pista {
+  transform: translateX(-50%);
+}
+#inst-4:checked ~ .carrussell-contenidor .carrussell-pista {
+  transform: translateX(-75%);
+}
 
 /* botones de flecha laterales */
 .fletxa-carrusel {
@@ -542,7 +553,9 @@ h3,
   border: 2px solid var(--color-cian-oscuro);
   cursor: pointer;
   z-index: 5;
-  transition: background-color 0.25s ease, transform 0.25s ease;
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease;
 }
 
 .fletxa-carrusel:hover {
@@ -550,8 +563,12 @@ h3,
   transform: translateY(-50%) scale(1.08);
 }
 
-.fletxa-carrusel.esquerra { left: 12px; }
-.fletxa-carrusel.dreta { right: 12px; }
+.fletxa-carrusel.esquerra {
+  left: 12px;
+}
+.fletxa-carrusel.dreta {
+  right: 12px;
+}
 
 #inst-1:checked ~ .carrussell-contenidor .prev-1,
 #inst-1:checked ~ .carrussell-contenidor .next-1,
@@ -580,7 +597,9 @@ h3,
   border: 2px solid var(--color-cian-oscuro);
   background-color: #ffffff;
   cursor: pointer;
-  transition: background-color 0.25s ease, transform 0.25s ease;
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease;
 }
 
 #inst-1:checked ~ .punts-carrusel label[for="inst-1"],
@@ -601,6 +620,157 @@ h3,
     height: 34px;
     padding: 6px;
   }
+}
+
+/* --- section musica --- */
+.seccio-musica {
+  padding: 48px 16px 64px;
+}
+
+/* ligca pestañas */
+#mus-tots:checked ~ .filtres-concerts label[for="mus-tots"],
+#mus-albums:checked ~ .filtres-concerts label[for="mus-albums"],
+#mus-senzills:checked ~ .filtres-concerts label[for="mus-senzills"] {
+  background-color: var(--color-terracota);
+  border-color: var(--color-terracota);
+  color: #ffffff;
+}
+
+#mus-albums:checked ~ .llista-musica .item-musica.senzill,
+#mus-senzills:checked ~ .llista-musica .item-musica.album {
+  display: none !important;
+}
+
+.item-musica {
+  animation: aparicioTargeta 0.35s ease both;
+}
+
+/* tarjetas de discografia */
+.targeta-disc {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.targeta-disc:hover {
+  transform: translate(-4px, -6px);
+  box-shadow: 10px 10px 0 var(--color-cian-oscuro);
+}
+
+.portada-marc {
+  overflow: hidden;
+  border: 2px solid var(--color-petroleo);
+}
+
+.portada-marc img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.targeta-disc:hover .portada-marc img {
+  transform: scale(1.06) rotate(1.5deg);
+}
+
+.data-llancament {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-cian-oscuro);
+}
+
+.titol-disc {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-terracota);
+  margin-bottom: 8px;
+}
+
+.descripcio-disc {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* reproductor audio */
+.caixa-reproductor {
+  background-color: #ffffff;
+}
+
+.reproductor-audio {
+  width: 100%;
+  display: block;
+}
+
+/* tarjetas promo */
+.targeta-promocio {
+  position: relative;
+  overflow: hidden;
+  padding: 16px;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.targeta-promocio img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border: 2px solid var(--color-petroleo);
+  transition:
+    transform 0.45s ease,
+    filter 0.35s ease;
+}
+
+.peu-promocio {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background-color: var(--color-cian-oscuro);
+  color: #ffffff;
+  font-weight: 700;
+  text-align: center;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.targeta-promocio:hover {
+  transform: translateY(-6px) rotate(-1deg);
+  box-shadow: 10px 10px 0 var(--color-cian-oscuro);
+}
+
+.targeta-promocio:hover img {
+  transform: scale(1.04);
+  filter: contrast(1.06);
+}
+
+.targeta-promocio:hover .peu-promocio {
+  background-color: var(--color-terracota);
+}
+
+/* galeria */
+.item-galeria {
+  border: 2px solid var(--color-cian-oscuro);
+  box-shadow: 4px 4px 0 var(--color-terracota);
+  overflow: hidden;
+  background-color: #ffffff;
+  transition: transform 0.3s ease;
+}
+
+.item-galeria img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.item-galeria:hover {
+  transform: translateY(-4px);
+}
+
+.item-galeria:hover img {
+  transform: scale(1.07);
 }
 
 /* --- footer --- */
@@ -672,4 +842,170 @@ footer,
   text-align: right;
   color: #b5ada0;
   font-size: 0.9rem;
+}
+
+/* --- movil --- */
+@media (max-width: 768px) {
+  .header-contenido {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .header-contenido > img.logo {
+    width: 72px;
+    height: 72px;
+  }
+
+  .nav-principal {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+  }
+
+  .nav-principal a {
+    font-size: 0.78rem;
+  }
+
+  main {
+    min-height: 60vh;
+  }
+
+  .seccio-historia,
+  .seccio-concerts,
+  .seccio-musica,
+  .seccio-contacte {
+    padding: 32px 12px 48px;
+  }
+
+  .titol-historia,
+  .titol-concerts,
+  .titol-contacte,
+  .titol-secundari {
+    font-size: 2rem;
+  }
+
+  .linies-trajectoria {
+    padding-left: 24px;
+  }
+
+  .linia::before {
+    left: -34px;
+  }
+
+  .filtres-concerts {
+    gap: 8px;
+  }
+
+  .boto-filtre {
+    padding: 8px 14px;
+  }
+
+  .footer-flex,
+  .site-footer .container {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .footer-copy {
+    margin: 0;
+    text-align: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .contenedor,
+  .container {
+    width: 94%;
+  }
+
+  .header-contenido > img.logo {
+    width: 64px;
+    height: 64px;
+  }
+
+  .header-contenido > a.logo {
+    font-size: 1.45rem;
+  }
+
+  .nav-principal {
+    gap: 8px 12px;
+  }
+
+  .nav-principal a {
+    font-size: 0.72rem;
+  }
+
+  .hero {
+    padding: 56px 16px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .tagline {
+    font-size: 1.15rem;
+  }
+
+  .tarjeta-collage,
+  .tarjeta-historia {
+    padding: 20px 16px;
+  }
+
+  .linies-trajectoria {
+    padding-left: 18px;
+  }
+
+  .linia {
+    padding: 16px;
+  }
+
+  .linia::before {
+    left: -28px;
+    width: 14px;
+    height: 14px;
+  }
+
+  .capcalera-fita {
+    align-items: flex-start;
+  }
+
+  .carrussell-contenidor {
+    padding: 16px 38px;
+  }
+
+  .fletxa-carrusel.esquerra {
+    left: 4px;
+  }
+
+  .fletxa-carrusel.dreta {
+    right: 4px;
+  }
+
+  .carrussell-slide img {
+    max-height: 240px;
+  }
+
+  .carrussell-slide figcaption {
+    font-size: 0.88rem;
+  }
+
+  .mapa-contacte {
+    height: 200px;
+  }
+
+  .social-links a {
+    width: 38px;
+    height: 38px;
+  }
+
+  footer,
+  .site-footer {
+    padding: 24px 12px;
+  }
 }
